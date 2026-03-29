@@ -1,14 +1,9 @@
-# qr-encode
+# qr-encoder
 
-QR code generator (text-based)
+QR code generator (text to ASCII QR). Zero-dependency, single-file Python CLI.
 
 ## Usage
 
 ```bash
 python3 qr_encode.py --help
 ```
-
-## Features
-
-- Zero dependencies (Python 3.8+)
-- Single file implementation
